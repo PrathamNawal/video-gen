@@ -10,3 +10,12 @@ dhoni/audio/trimmed/
 dhoni/assets/prep/
 __pycache__/
 *.pyc
+chandrayaan/out/probe/
+chandrayaan/out/chunks/
+chandrayaan/out/burn/
+chandrayaan/out/clean_4k.mp4
+chandrayaan/out/chandrayaan3_4k.mp4
+chandrayaan/audio/lines/
+chandrayaan/audio/trimmed/
+chandrayaan/audio/*.wav
+chandrayaan/assets/prep/
