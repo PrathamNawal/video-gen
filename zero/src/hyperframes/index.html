@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1920, height=1080">
+<script src="gsap.min.js"></script>
+<style>
+@font-face { font-family: "Bebas"; src: url("BebasNeue-Regular.ttf"); }
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1920px; height:1080px; overflow:hidden; background:#0b0f1f; font-family:"Bebas", sans-serif; color:#f6f3ec; }
+#root { position:relative; width:1920px; height:1080px; background:radial-gradient(ellipse at 50% 42%, #1b2348 0%, #0b0f1f 62%, #05070f 100%); }
+.abs { position:absolute; left:0; width:100%; text-align:center; white-space:nowrap; }
+#kicker { top:130px; font-size:130px; letter-spacing:14px; }
+#kicker span { display:inline-block; margin:0 18px; opacity:0; }
+#kicker span.in { color:#ff9933; }
+#nothing { top:300px; font-size:430px; line-height:1; letter-spacing:8px; opacity:0; }
+#ring { position:absolute; left:750px; top:310px; width:420px; height:420px; overflow:visible; opacity:0; }
+#every { top:785px; font-size:100px; letter-spacing:18px; color:#ff9933; opacity:0; }
+.dot { position:absolute; width:8px; height:8px; border-radius:50%; background:#f6f3ec; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="4.4333" data-width="1920" data-height="1080">
+  <div id="stars"></div>
+  <div id="kicker" class="abs"><span class="in">INDIA</span><span>GAVE</span><span>THE</span><span>WORLD</span></div>
+  <div id="nothing" class="abs">NOTHING</div>
+  <svg id="ring" viewBox="0 0 480 480">
+    <ellipse cx="240" cy="240" rx="170" ry="225" fill="none" stroke="#ff9933" stroke-width="72"/>
+  </svg>
+  <div id="every" class="abs">AND IT CHANGED EVERYTHING</div>
+</div>
+<script>
+  const stars = document.getElementById("stars");
+  let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  for (let i = 0; i < 130; i++) {
+    const d = document.createElement("div"); d.className = "dot";
+    const s = 2 + rnd() * 5;
+    Object.assign(d.style, { left: rnd() * 1920 + "px", top: rnd() * 1080 + "px", width: s + "px", height: s + "px", opacity: 0.15 + rnd() * 0.5 });
+    stars.appendChild(d);
+  }
+  window.__timelines = window.__timelines || {};
+  const tl = gsap.timeline({ paused: true });
+  const words = document.querySelectorAll("#kicker span");
+  const at = {"words": [0.421, 0.722, 0.943, 1.043], "nothing": 1.525, "and": 2.599, "changed": 3.042};
+  [0, 1, 2, 3].forEach(i => tl.fromTo(words[i], { opacity: 0, y: 46 }, { opacity: 1, y: 0, duration: 0.25, ease: "power3.out" }, at.words[i] - 0.08));
+  tl.fromTo("#nothing", { opacity: 0, scale: 1.7 }, { opacity: 1, scale: 1, duration: 0.22, ease: "power4.in" }, at.nothing - 0.12);
+  tl.fromTo("#root", { x: -18 }, { x: 0, duration: 0.4, ease: "elastic.out(1, 0.25)", immediateRender: false }, at.nothing + 0.1);
+  tl.to("#nothing", { scaleX: 0.04, opacity: 0, duration: 0.3, ease: "power3.in" }, at.and - 0.3);
+  tl.fromTo("#ring", { opacity: 0, scaleX: 0.05 }, { opacity: 1, scaleX: 1, duration: 0.45, ease: "back.out(1.8)", transformOrigin: "50% 50%" }, at.and);
+  tl.fromTo("#every", { opacity: 0, letterSpacing: "60px" }, { opacity: 1, letterSpacing: "18px", duration: 0.55, ease: "power2.out" }, at.changed);
+  tl.to(["#kicker", "#every"], { opacity: 0, duration: 0.2 }, 4.4333 - 0.4);
+  tl.to("#ring", { scale: 9, duration: 0.45, ease: "power3.in" }, 4.4333 - 0.45);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

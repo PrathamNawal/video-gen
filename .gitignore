@@ -19,3 +19,7 @@ chandrayaan/audio/lines/
 chandrayaan/audio/trimmed/
 chandrayaan/audio/*.wav
 chandrayaan/assets/prep/
+zero/audio/
+zero/clips/
+zero/edit/
+zero/out/zero_4k.mp4
