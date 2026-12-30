@@ -1,0 +1,254 @@
+[
+ {
+  "line": "l1",
+  "word": "India",
+  "start": 0.421,
+  "end": 0.682
+ },
+ {
+  "line": "l1",
+  "word": "gave",
+  "start": 0.722,
+  "end": 0.903
+ },
+ {
+  "line": "l1",
+  "word": "the",
+  "start": 0.943,
+  "end": 1.023
+ },
+ {
+  "line": "l1",
+  "word": "world",
+  "start": 1.043,
+  "end": 1.345
+ },
+ {
+  "line": "l1",
+  "word": "nothing.",
+  "start": 1.525,
+  "end": 1.806
+ },
+ {
+  "line": "l2",
+  "word": "And",
+  "start": 2.599,
+  "end": 2.72
+ },
+ {
+  "line": "l2",
+  "word": "it",
+  "start": 2.881,
+  "end": 2.941
+ },
+ {
+  "line": "l2",
+  "word": "changed",
+  "start": 3.042,
+  "end": 3.465
+ },
+ {
+  "line": "l2",
+  "word": "everything.",
+  "start": 3.646,
+  "end": 4.069
+ },
+ {
+  "line": "l3",
+  "word": "In",
+  "start": 4.68,
+  "end": 4.74
+ },
+ {
+  "line": "l3",
+  "word": "628,",
+  "start": 4.841,
+  "end": 5.723
+ },
+ {
+  "line": "l3",
+  "word": "Brahmagupta",
+  "start": 5.864,
+  "end": 6.546
+ },
+ {
+  "line": "l3",
+  "word": "wrote",
+  "start": 6.586,
+  "end": 6.786
+ },
+ {
+  "line": "l3",
+  "word": "the",
+  "start": 6.826,
+  "end": 6.927
+ },
+ {
+  "line": "l3",
+  "word": "first",
+  "start": 6.967,
+  "end": 7.248
+ },
+ {
+  "line": "l3",
+  "word": "rules",
+  "start": 7.328,
+  "end": 7.649
+ },
+ {
+  "line": "l3",
+  "word": "for",
+  "start": 7.709,
+  "end": 7.829
+ },
+ {
+  "line": "l3",
+  "word": "zero",
+  "start": 7.889,
+  "end": 8.291
+ },
+ {
+  "line": "l3",
+  "word": "as",
+  "start": 8.531,
+  "end": 8.612
+ },
+ {
+  "line": "l3",
+  "word": "a",
+  "start": 8.652,
+  "end": 8.692
+ },
+ {
+  "line": "l3",
+  "word": "number.",
+  "start": 8.732,
+  "end": 9.033
+ },
+ {
+  "line": "l4",
+  "word": "India's",
+  "start": 9.533,
+  "end": 9.875
+ },
+ {
+  "line": "l4",
+  "word": "numerals",
+  "start": 9.955,
+  "end": 10.437
+ },
+ {
+  "line": "l4",
+  "word": "travelled",
+  "start": 10.578,
+  "end": 10.979
+ },
+ {
+  "line": "l4",
+  "word": "to",
+  "start": 11.019,
+  "end": 11.1
+ },
+ {
+  "line": "l4",
+  "word": "Baghdad,",
+  "start": 11.14,
+  "end": 11.742
+ },
+ {
+  "line": "l4",
+  "word": "then",
+  "start": 12.043,
+  "end": 12.244
+ },
+ {
+  "line": "l4",
+  "word": "to",
+  "start": 12.345,
+  "end": 12.425
+ },
+ {
+  "line": "l4",
+  "word": "Europe.",
+  "start": 12.565,
+  "end": 12.826
+ },
+ {
+  "line": "l5",
+  "word": "Today,",
+  "start": 13.327,
+  "end": 13.669
+ },
+ {
+  "line": "l5",
+  "word": "every",
+  "start": 13.95,
+  "end": 14.15
+ },
+ {
+  "line": "l5",
+  "word": "computer",
+  "start": 14.211,
+  "end": 14.672
+ },
+ {
+  "line": "l5",
+  "word": "runs",
+  "start": 14.793,
+  "end": 15.054
+ },
+ {
+  "line": "l5",
+  "word": "on",
+  "start": 15.154,
+  "end": 15.235
+ },
+ {
+  "line": "l5",
+  "word": "zeros",
+  "start": 15.315,
+  "end": 15.777
+ },
+ {
+  "line": "l5",
+  "word": "and",
+  "start": 15.998,
+  "end": 16.118
+ },
+ {
+  "line": "l5",
+  "word": "ones.",
+  "start": 16.259,
+  "end": 16.48
+ },
+ {
+  "line": "l6",
+  "word": "Zero.",
+  "start": 17.12,
+  "end": 17.502
+ },
+ {
+  "line": "l6",
+  "word": "An",
+  "start": 17.803,
+  "end": 17.883
+ },
+ {
+  "line": "l6",
+  "word": "idea",
+  "start": 17.943,
+  "end": 18.284
+ },
+ {
+  "line": "l6",
+  "word": "from",
+  "start": 18.405,
+  "end": 18.545
+ },
+ {
+  "line": "l6",
+  "word": "India.",
+  "start": 18.626,
+  "end": 18.947
+ }
+]

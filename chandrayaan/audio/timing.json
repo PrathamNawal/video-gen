@@ -1,0 +1,350 @@
+{
+  "total_duration": 20.042,
+  "lead_in": 0.3,
+  "tail_out": 1.5,
+  "tempo": 1.0876,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "main",
+      "caption": "In 2019, India's Moon lander crashed.",
+      "vo": "In twenty nineteen, India's Moon lander crashed.",
+      "start": 0.3,
+      "end": 3.123,
+      "duration": 2.823,
+      "words": [
+        0.3,
+        0.4,
+        1.8,
+        1.98,
+        2.18,
+        2.62
+      ],
+      "heard": [
+        [
+          "In",
+          0.0
+        ],
+        [
+          "2019,",
+          0.4
+        ],
+        [
+          "India's",
+          1.8
+        ],
+        [
+          "moon",
+          1.98
+        ],
+        [
+          "lander",
+          2.18
+        ],
+        [
+          "crashed.",
+          2.62
+        ]
+      ]
+    },
+    {
+      "id": 2,
+      "scene": "main",
+      "caption": "Four years later, India tried again.",
+      "vo": "Four years later, India tried again.",
+      "start": 3.523,
+      "end": 5.539,
+      "duration": 2.017,
+      "words": [
+        3.68,
+        3.76,
+        3.98,
+        4.6,
+        4.86,
+        5.16
+      ],
+      "heard": [
+        [
+          "Four",
+          3.68
+        ],
+        [
+          "years",
+          3.76
+        ],
+        [
+          "later,",
+          3.98
+        ],
+        [
+          "India",
+          4.6
+        ],
+        [
+          "tried",
+          4.86
+        ],
+        [
+          "again.",
+          5.16
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "scene": "main",
+      "caption": "The target: near the Moon's south pole, where no one had ever landed.",
+      "vo": "The target: near the Moon's south pole, where no one had ever landed.",
+      "start": 5.839,
+      "end": 9.606,
+      "duration": 3.767,
+      "words": [
+        5.839,
+        5.94,
+        6.66,
+        6.84,
+        7.04,
+        7.5,
+        7.62,
+        8.0,
+        8.32,
+        8.54,
+        8.76,
+        8.9,
+        9.14
+      ],
+      "heard": [
+        [
+          "The",
+          5.82
+        ],
+        [
+          "target,",
+          5.94
+        ],
+        [
+          "near",
+          6.66
+        ],
+        [
+          "the",
+          6.84
+        ],
+        [
+          "moon's",
+          7.04
+        ],
+        [
+          "south",
+          7.5
+        ],
+        [
+          "pole",
+          7.62
+        ],
+        [
+          "where",
+          8.0
+        ],
+        [
+          "no",
+          8.32
+        ],
+        [
+          "one",
+          8.54
+        ],
+        [
+          "had",
+          8.76
+        ],
+        [
+          "ever",
+          8.9
+        ],
+        [
+          "landed.",
+          9.14
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "scene": "main",
+      "caption": "At 6:04 in the evening, Vikram touched down.",
+      "vo": "At six oh four in the evening, Vikram touched down.",
+      "start": 10.006,
+      "end": 12.835,
+      "duration": 2.828,
+      "words": [
+        10.006,
+        10.12,
+        10.64,
+        10.86,
+        10.96,
+        11.82,
+        12.02,
+        12.26
+      ],
+      "heard": [
+        [
+          "At",
+          9.98
+        ],
+        [
+          "604",
+          10.12
+        ],
+        [
+          "in",
+          10.64
+        ],
+        [
+          "the",
+          10.86
+        ],
+        [
+          "evening,",
+          10.96
+        ],
+        [
+          "Vikram",
+          11.82
+        ],
+        [
+          "touched",
+          12.02
+        ],
+        [
+          "down.",
+          12.26
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "scene": "main",
+      "caption": "India became the fourth country to soft-land on the Moon,",
+      "vo": "India became the fourth country to soft land on the Moon,",
+      "start": 13.385,
+      "end": 16.414,
+      "duration": 3.03,
+      "words": [
+        13.42,
+        13.72,
+        14.22,
+        14.22,
+        14.88,
+        15.12,
+        15.4,
+        15.96,
+        15.96,
+        16.08
+      ],
+      "heard": [
+        [
+          "India",
+          13.42
+        ],
+        [
+          "became",
+          13.72
+        ],
+        [
+          "the",
+          14.02
+        ],
+        [
+          "fourth",
+          14.22
+        ],
+        [
+          "country",
+          14.44
+        ],
+        [
+          "to",
+          14.88
+        ],
+        [
+          "soft",
+          15.12
+        ],
+        [
+          "land",
+          15.4
+        ],
+        [
+          "on",
+          15.76
+        ],
+        [
+          "the",
+          15.96
+        ],
+        [
+          "moon",
+          16.08
+        ]
+      ]
+    },
+    {
+      "id": 6,
+      "scene": "main",
+      "caption": "and the first to land near its south pole.",
+      "vo": "and the first to land near its south pole.",
+      "start": 16.614,
+      "end": 18.542,
+      "duration": 1.927,
+      "words": [
+        16.614,
+        16.7,
+        16.82,
+        17.0,
+        17.22,
+        17.44,
+        17.68,
+        17.84,
+        18.1
+      ],
+      "heard": [
+        [
+          "and",
+          16.34
+        ],
+        [
+          "the",
+          16.7
+        ],
+        [
+          "first",
+          16.82
+        ],
+        [
+          "to",
+          17.0
+        ],
+        [
+          "land",
+          17.22
+        ],
+        [
+          "near",
+          17.44
+        ],
+        [
+          "its",
+          17.68
+        ],
+        [
+          "south",
+          17.84
+        ],
+        [
+          "pole.",
+          18.1
+        ]
+      ]
+    }
+  ]
+}

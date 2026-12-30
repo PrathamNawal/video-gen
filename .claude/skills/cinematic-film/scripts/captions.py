@@ -22,6 +22,8 @@ MAX_WORDS = {"highlighter": 6, "clean": 9, "paper": 8, "redbar": 5}
 def words_with_times(seg):
     """[(word as displayed, start time)] for one line: display text, spoken-text timing."""
     disp = seg["caption"].replace('"', "").split()
+    if len(seg.get("words", [])) == len(disp):       # measured word times (e.g. from a speech recogniser)
+        return list(zip(disp, seg["words"]))
     lens = []
     for w in disp:
         letters = len(re.sub(r"[^A-Za-z]", "", w))

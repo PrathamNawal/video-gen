@@ -1,0 +1,46 @@
+{
+ "segments": [
+  {
+   "id": 1,
+   "scene": "main",
+   "caption": "In 2019, India's Moon lander crashed.",
+   "vo": "In twenty nineteen, India's Moon lander crashed.",
+   "gap_after": 0.4
+  },
+  {
+   "id": 2,
+   "scene": "main",
+   "caption": "Four years later, India tried again.",
+   "vo": "Four years later, India tried again.",
+   "gap_after": 0.3
+  },
+  {
+   "id": 3,
+   "scene": "main",
+   "caption": "The target: near the Moon's south pole, where no one had ever landed.",
+   "vo": "The target: near the Moon's south pole, where no one had ever landed.",
+   "gap_after": 0.4
+  },
+  {
+   "id": 4,
+   "scene": "main",
+   "caption": "At 6:04 in the evening, Vikram touched down.",
+   "vo": "At six oh four in the evening, Vikram touched down.",
+   "gap_after": 0.55
+  },
+  {
+   "id": 5,
+   "scene": "main",
+   "caption": "India became the fourth country to soft-land on the Moon,",
+   "vo": "India became the fourth country to soft land on the Moon,",
+   "gap_after": 0.2
+  },
+  {
+   "id": 6,
+   "scene": "main",
+   "caption": "and the first to land near its south pole.",
+   "vo": "and the first to land near its south pole.",
+   "gap_after": 0.3
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Far South",
+ "lines": [
+  {
+   "id": 1,
+   "text": "In 2019, India's Moon lander crashed.",
+   "spoken": "In twenty nineteen, India's Moon lander crashed.",
+   "gap": 0.4
+  },
+  {
+   "id": 2,
+   "text": "Four years later, India tried again.",
+   "spoken": "Four years later, India tried again.",
+   "gap": 0.3
+  },
+  {
+   "id": 3,
+   "text": "The target: near the Moon's south pole, where no one had ever landed.",
+   "spoken": "The target: near the Moon's south pole, where no one had ever landed.",
+   "gap": 0.4
+  },
+  {
+   "id": 4,
+   "text": "At 6:04 in the evening, Vikram touched down.",
+   "spoken": "At six oh four in the evening, Vikram touched down.",
+   "gap": 0.55
+  },
+  {
+   "id": 5,
+   "text": "India became the fourth country to soft-land on the Moon,",
+   "spoken": "India became the fourth country to soft land on the Moon,",
+   "gap": 0.2
+  },
+  {
+   "id": 6,
+   "text": "and the first to land near its south pole.",
+   "spoken": "and the first to land near its south pole."
+  }
+ ]
+}

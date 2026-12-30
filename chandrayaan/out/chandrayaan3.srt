@@ -1,0 +1,35 @@
+1
+00:00:00,300 --> 00:00:03,373
+In 2019, India's Moon lander crashed.
+
+2
+00:00:03,680 --> 00:00:05,789
+Four years later, India tried again.
+
+3
+00:00:05,839 --> 00:00:08,000
+The target: near the Moon's south pole,
+
+4
+00:00:08,000 --> 00:00:09,856
+where no one had ever landed.
+
+5
+00:00:10,006 --> 00:00:11,820
+At 6:04 in the evening,
+
+6
+00:00:11,820 --> 00:00:13,085
+Vikram touched down.
+
+7
+00:00:13,420 --> 00:00:16,080
+India became the fourth country to soft-land on the
+
+8
+00:00:16,080 --> 00:00:16,664
+Moon,
+
+9
+00:00:16,614 --> 00:00:18,792
+and the first to land near its south pole.

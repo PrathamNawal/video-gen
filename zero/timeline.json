@@ -1,0 +1,85 @@
+{
+ "lines": [
+  {
+   "id": "l1",
+   "voice": "chatterbox",
+   "scene": "hook",
+   "text": "India gave the world nothing.",
+   "say": "India gave the world... nothing.",
+   "start": 0.2,
+   "end": 1.967
+  },
+  {
+   "id": "l2",
+   "voice": "chatterbox",
+   "scene": "hook",
+   "text": "And it changed everything.",
+   "say": "And it changed everything.",
+   "start": 2.317,
+   "end": 4.25
+  },
+  {
+   "id": "l3",
+   "voice": "kokoro",
+   "scene": "rules",
+   "text": "In 628, Brahmagupta wrote the first rules for zero as a number.",
+   "say": "In six twenty eight, Brahmagupta wrote the first rules for zero as a number.",
+   "start": 4.6,
+   "end": 9.133
+  },
+  {
+   "id": "l4",
+   "voice": "kokoro",
+   "scene": "route",
+   "text": "India's numerals travelled to Baghdad, then to Europe.",
+   "say": "India's numerals travelled to Baghdad, then to Europe.",
+   "start": 9.433,
+   "end": 12.967
+  },
+  {
+   "id": "l5",
+   "voice": "kokoro",
+   "scene": "binary",
+   "text": "Today, every computer runs on zeros and ones.",
+   "say": "Today, every computer runs on zeros and ones.",
+   "start": 13.267,
+   "end": 16.6
+  },
+  {
+   "id": "l6",
+   "voice": "chatterbox",
+   "scene": "end",
+   "text": "Zero. An idea from India.",
+   "say": "Zero. An idea, from India.",
+   "start": 17.0,
+   "end": 19.067
+  }
+ ],
+ "scenes": {
+  "hook": {
+   "start": 0.0,
+   "end": 4.433333333333334,
+   "frames": 133
+  },
+  "rules": {
+   "start": 4.433333333333334,
+   "end": 9.266666666666667,
+   "frames": 145
+  },
+  "route": {
+   "start": 9.266666666666667,
+   "end": 13.133333333333333,
+   "frames": 116
+  },
+  "binary": {
+   "start": 13.133333333333333,
+   "end": 16.8,
+   "frames": 110
+  },
+  "end": {
+   "start": 16.8,
+   "end": 20.0,
+   "frames": 96
+  }
+ }
+}
